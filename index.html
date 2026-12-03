@@ -8,6 +8,7 @@ layout: default
     <li><a href="#capabilities">Capabilities</a></li>
     <li><a href="#applications">Possible applications</a></li>
     <li><a href="#publications">Publications</a></li>
+    <li><a href="https://jqmc-project.github.io/jQMC-benchmark/">Benchmarks</a></li>
     <li><a href="https://github.com/jqmc-project">GitHub</a></li>
   </ul>
 </div></nav>
@@ -17,12 +18,13 @@ layout: default
     <h1>Quantum Monte Carlo for molecules and solids, <em>on CPUs and GPUs</em>.</h1>
     <p class="lead">jQMC runs variational Monte Carlo (VMC) and lattice-regularized diffusion Monte Carlo (LRDMC) for open-boundary and periodic systems. Rust kernels drive CPUs, JAX drives GPUs, and the same input runs from a laptop to a multi-GPU supercomputer.</p>
     <div class="install"><code id="pipcmd">pip install jqmc==0.3.0a2</code><button type="button" id="copy">Copy</button></div>
-    <div class="ctas">
-      <a class="btn primary" href="https://jqmc-project.github.io/jQMC/">Read the documentation</a>
-      <a class="btn ghost" href="https://github.com/jqmc-project/jQMC">View on GitHub</a>
-    </div>
   </div>
   <figure class="logo"><img alt="jQMC, ab initio quantum Monte Carlo" src="/assets/img/jqmc-logo.jpg" width="1100" height="368"></figure>
+  <div class="ctas">
+    <a class="btn primary" href="https://jqmc-project.github.io/jQMC/">jQMC documentation</a>
+    <a class="btn ghost" href="https://jqmc-project.github.io/aiida-jQMC/">aiida-jQMC documentation</a>
+    <a class="btn ghost" href="https://jqmc-project.github.io/jQMC-benchmark/">jQMC Validation and Benchmarks</a>
+  </div>
 </div></header>
 
 <section id="software"><div class="wrap">
@@ -49,6 +51,7 @@ layout: default
       <span class="label">You get</span>
       <div class="chip">Energies<small>VMC and LRDMC, with error bars</small></div>
       <div class="chip">Forces, pressure, stress<small>analytic derivatives</small></div>
+      <div class="chip">Physical properties<small>coming soon</small></div>
       <div class="chip">Provenance graph<small>every input and restart</small></div>
     </div>
   </div>
